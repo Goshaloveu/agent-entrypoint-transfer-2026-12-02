@@ -1,0 +1,4 @@
+interface:
+  display_name: "Единая точка входа агентов"
+  short_description: "Совместное ревью AGENTS.md и skills по источникам"
+  default_prompt: "Используй $agent-entrypoint-review, чтобы проверить моё предложение к единой точке входа агентов и при необходимости предложить обоснованную замену."
